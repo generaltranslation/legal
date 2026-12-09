@@ -1,7 +1,7 @@
 ---
 document_type: "reference"
 description: "How General Translation collects, uses, and discloses personal data."
-last_updated: "2026-10-07"
+last_updated: "2026-12-09"
 ---
 
 # Privacy Policy
@@ -162,6 +162,28 @@ The add-on requests the narrowest scopes available for its function, including t
 - Where the data has been aggregated and anonymized.
 
 **Limited Use.** General Translation’s use and transfer of information received from Google APIs to any other app will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+
+## Webflow Data
+
+This section describes how General Translation accesses, uses, stores, and shares data obtained through Webflow APIs (“**Webflow data**”) when you use Locadex, our app for Webflow. This section supplements the rest of this Privacy Policy.
+
+**Data Access.** With your authorization, we access:
+
+- Your Webflow user identifier and email address, to link the Locadex panel in Webflow to your General Translation account;
+
+- The Webflow sites you authorize and their locales; and
+
+- The text of the pages, components, and CMS items you choose to translate, image alt text, and the values of CMS fields copied between locales.
+
+We do not download the contents of images or files.
+
+**Use.** We use Webflow data solely to provide the translation features you request, including translating your content and writing the translations into your site’s secondary locales. We do not use Webflow data for advertising, we do not sell it, and we do not use it to train generalized artificial intelligence or machine-learning models.
+
+**Sharing.** To produce translations, we disclose the text you translate to vendors that provide artificial intelligence services, as described under “AI Service Providers” above and listed on our [Subprocessors](https://generaltranslation.com/legal/subprocessors) page. We do not otherwise transfer Webflow data to others except as necessary to provide the Service or as required by law.
+
+**Storage.** The source text and its translations are stored in your General Translation project, where you can edit and delete them. Credentials used to access Webflow are stored in encrypted form on our servers. We retain Webflow data only as long as reasonably necessary to provide the Service, as described in the “Retention” section below.
+
+**Disconnecting and Uninstalling.** Disconnecting Webflow in the General Translation dashboard deletes the connection and revokes its Webflow authorization once no other connection in your organization uses it. Uninstalling Locadex in Webflow ends our access to your Webflow sites immediately. Source text and translations already stored in your General Translation project remain there until you delete them.
 
 ## Your Choices
 
