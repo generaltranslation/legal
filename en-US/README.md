@@ -13,3 +13,4 @@ These documents are the canonical United States English versions published by Ge
 - [Privacy Policy](privacy-policy.md)
 - [Subprocessors](subprocessors.md)
 - [Terms of Service](terms.md)
+- [YouTube API Services Privacy Notice](youtube-api-services.md)
