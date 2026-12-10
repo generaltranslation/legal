@@ -1,7 +1,7 @@
 ---
 document_type: "reference"
 description: "How General Translation collects, uses, and discloses personal data."
-last_updated: "2026-10-07"
+last_updated: "2026-12-10"
 ---
 
 # Privacy Policy
@@ -162,6 +162,16 @@ The add-on requests the narrowest scopes available for its function, including t
 - Where the data has been aggregated and anonymized.
 
 **Limited Use.** General Translation’s use and transfer of information received from Google APIs to any other app will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+
+## YouTube API Services
+
+General Translation uses YouTube API Services to publish and manage videos on its own YouTube channel. We use YouTube API Services only with our own YouTube account. We do not ask you to connect a YouTube account, and we do not use YouTube API Services to access, collect, store, or share information about you or any other YouTube user.
+
+**YouTube Terms and Google Privacy Policy.** When you watch or interact with our videos on YouTube, the [YouTube Terms of Service](https://www.youtube.com/t/terms) apply, and Google collects and uses information as described in the [Google Privacy Policy](https://policies.google.com/privacy).
+
+**Storage and Deletion.** We do not store any YouTube API data about you, so there is no such data for us to delete. If you have a question about your data, contact us using the details at the end of this Privacy Policy.
+
+**Revoking Access.** You can review and revoke any app’s access to your Google account at any time on [Google’s security settings page](https://security.google.com/settings/security/permissions).
 
 ## Your Choices
 
