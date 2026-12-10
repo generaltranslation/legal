@@ -26,20 +26,22 @@ function parseFrontmatter(source, file) {
   return { metadata, body: source.slice(match[0].length) };
 }
 
-const entries = await readdir(localeDirectory, { withFileTypes: true });
+const unlistedDirectory = path.join(localeDirectory, 'unlisted');
+const entries = await readdir(localeDirectory, { recursive: true, withFileTypes: true });
 const publishedFiles = entries
   .filter(
     (entry) =>
+      (entry.parentPath === localeDirectory || entry.parentPath === unlistedDirectory) &&
       entry.isFile() &&
       entry.name.endsWith('.md') &&
       entry.name !== 'README.md' &&
       !entry.name.startsWith('_')
   )
-  .map((entry) => entry.name)
+  .map((entry) => path.relative(localeDirectory, path.join(entry.parentPath, entry.name)))
   .toSorted();
 
 for (const file of publishedFiles) {
-  if (!/^[a-z0-9][a-z0-9-]*\.md$/.test(file)) {
+  if (!/^[a-z0-9][a-z0-9-]*\.md$/.test(path.basename(file))) {
     report(file, 'published filenames must be lowercase and hyphenated');
   }
 
