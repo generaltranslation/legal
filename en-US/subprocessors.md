@@ -30,6 +30,7 @@ General Translation uses the following subprocessors to assist in providing its 
 | Anthropic                 | AI model provider                       | United States | [anthropic.com](https://anthropic.com)       |
 | xAI                       | AI model provider                       | United States | [x.ai](https://x.ai)                         |
 | ElevenLabs                | Audio processing and speech generation  | United States | [elevenlabs.io](https://elevenlabs.io)       |
+| fal                       | AI inference for video lip-sync         | United States | [fal.ai](https://fal.ai)                     |
 
 ## Notification of Changes
 
