@@ -1,7 +1,7 @@
 ---
 document_type: "reference"
 description: "List of subprocessors used by General Translation to provide its services."
-last_updated: "2026-06-23"
+last_updated: "2026-12-17"
 ---
 
 # Subprocessors
@@ -16,6 +16,7 @@ General Translation uses the following subprocessors to assist in providing its 
 | Cloudflare                | CDN and edge network                    | United States | [cloudflare.com](https://cloudflare.com)     |
 | Vercel                    | Application hosting                     | United States | [vercel.com](https://vercel.com)             |
 | Daytona                   | Development sandboxes                   | United States | [daytona.io](https://daytona.io)             |
+| Archil                    | Sandbox compute and shared file storage | United States | [archil.com](https://archil.com)             |
 | Modal                     | Serverless compute infrastructure       | United States | [modal.com](https://modal.com)               |
 | Sentry                    | Error monitoring                        | United States | [sentry.io](https://sentry.io)               |
 | PostHog                   | Product analytics                       | United States | [posthog.com](https://posthog.com)           |
@@ -28,6 +29,7 @@ General Translation uses the following subprocessors to assist in providing its 
 | OpenAI                    | AI model provider                       | United States | [openai.com](https://openai.com)             |
 | Anthropic                 | AI model provider                       | United States | [anthropic.com](https://anthropic.com)       |
 | xAI                       | AI model provider                       | United States | [x.ai](https://x.ai)                         |
+| ElevenLabs                | Audio processing and speech generation  | United States | [elevenlabs.io](https://elevenlabs.io)       |
 
 ## Notification of Changes
 
