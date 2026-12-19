@@ -1,12 +1,14 @@
 ---
 document_type: "reference"
-description: "List of subprocessors used by General Translation to provide its services."
-last_updated: "2026-12-17"
+description: "Current and upcoming subprocessors for General Translation’s services."
+last_updated: "2026-12-18"
 ---
 
 # Subprocessors
 
-General Translation uses the following subprocessors to assist in providing its services. This list is maintained in accordance with our [Data Processing Agreement](./data-processing.md).
+## Current Subprocessors
+
+General Translation uses the following subprocessors to provide its services.
 
 | Subprocessor              | Purpose                    | Location      | Link                                         |
 | ------------------------- | -------------------------- | ------------- | -------------------------------------------- |
@@ -15,7 +17,6 @@ General Translation uses the following subprocessors to assist in providing its 
 | Vercel                    | Hosting / Cloud Platform   | United States | [vercel.com](https://vercel.com)             |
 | Render                    | Hosting / Cloud Platform   | United States | [render.com](https://render.com)             |
 | Cloudflare                | Hosting / Cloud Platform   | United States | [cloudflare.com](https://cloudflare.com)     |
-| Archil                    | Compute / Storage          | United States | [archil.com](https://archil.com)             |
 | Daytona                   | Compute / Storage          | United States | [daytona.io](https://daytona.io)             |
 | Modal                     | Compute / Storage          | United States | [modal.com](https://modal.com)               |
 | PlanetScale               | Database Hosting           | United States | [planetscale.com](https://planetscale.com)   |
@@ -23,14 +24,22 @@ General Translation uses the following subprocessors to assist in providing its 
 | OpenAI                    | AI / Machine Learning      | United States | [openai.com](https://openai.com)             |
 | Anthropic                 | AI / Machine Learning      | United States | [anthropic.com](https://anthropic.com)       |
 | xAI                       | AI / Machine Learning      | United States | [x.ai](https://x.ai)                         |
-| ElevenLabs                | AI / Machine Learning      | United States | [elevenlabs.io](https://elevenlabs.io)       |
-| fal                       | AI / Machine Learning      | United States | [fal.ai](https://fal.ai)                     |
 | Sentry                    | Monitoring / Observability | United States | [sentry.io](https://sentry.io)               |
 | PostHog                   | Product Analytics          | United States | [posthog.com](https://posthog.com)           |
 | Stripe                    | Payments / Billing         | United States | [stripe.com](https://stripe.com)             |
 | Metronome                 | Payments / Billing         | United States | [metronome.com](https://metronome.com)       |
 | Temporal                  | Workflow Orchestration     | United States | [temporal.io](https://temporal.io)           |
 | GitHub                    | Source Code Hosting        | United States | [github.com](https://github.com)             |
+
+## Upcoming Subprocessors
+
+General Translation plans to appoint the following subprocessors no earlier than **January 4, 2027**, subject to the notice and objection process in [Section 3.2 of our Data Processing Agreement](./data-processing.md#32-notice-of-new-subprocessors).
+
+| Subprocessor              | Purpose                    | Location      | Link                                         |
+| ------------------------- | -------------------------- | ------------- | -------------------------------------------- |
+| Archil                    | Compute / Storage          | United States | [archil.com](https://archil.com)             |
+| ElevenLabs                | AI / Machine Learning      | United States | [elevenlabs.io](https://elevenlabs.io)       |
+| fal                       | AI / Machine Learning      | United States | [fal.ai](https://fal.ai)                     |
 
 ## Notification of Changes
 
