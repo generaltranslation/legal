@@ -20,7 +20,6 @@ General Translation uses the following subprocessors to provide its services.
 | Daytona                   | Compute / Storage          | United States | [daytona.io](https://daytona.io)             |
 | Modal                     | Compute / Storage          | United States | [modal.com](https://modal.com)               |
 | PlanetScale               | Database Hosting           | United States | [planetscale.com](https://planetscale.com)   |
-| Upstash                   | Database Hosting           | United States | [upstash.com](https://upstash.com)           |
 | OpenAI                    | AI / Machine Learning      | United States | [openai.com](https://openai.com)             |
 | Anthropic                 | AI / Machine Learning      | United States | [anthropic.com](https://anthropic.com)       |
 | xAI                       | AI / Machine Learning      | United States | [x.ai](https://x.ai)                         |
@@ -33,11 +32,12 @@ General Translation uses the following subprocessors to provide its services.
 
 ## Upcoming Subprocessors
 
-General Translation plans to appoint the following subprocessors no earlier than **January 4, 2027**, subject to the notice and objection process in [Section 3.2 of our Data Processing Agreement](./data-processing.md#32-notice-of-new-subprocessors).
+General Translation proposes to add the following providers to its current subprocessor list no earlier than **January 4, 2027**, subject to the notice and objection process in [Section 3.2 of our Data Processing Agreement](./data-processing.md#32-notice-of-new-subprocessors).
 
 | Subprocessor              | Purpose                    | Location      | Link                                         |
 | ------------------------- | -------------------------- | ------------- | -------------------------------------------- |
 | Archil                    | Compute / Storage          | United States | [archil.com](https://archil.com)             |
+| Upstash                   | Database Hosting           | United States | [upstash.com](https://upstash.com)           |
 | ElevenLabs                | AI / Machine Learning      | United States | [elevenlabs.io](https://elevenlabs.io)       |
 | fal                       | AI / Machine Learning      | United States | [fal.ai](https://fal.ai)                     |
 
